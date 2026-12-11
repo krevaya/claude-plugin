@@ -1,0 +1,20 @@
+{
+  "name": "krevaya",
+  "displayName": "Krevaya",
+  "version": "0.1.0",
+  "description": "Plan, write, design and schedule social posts from Claude with Krevaya. Drafts are written in your brand's voice, built to reach new people, and land in your Krevaya review queue for you to approve.",
+  "author": {
+    "name": "Gopherlume LLC",
+    "email": "support@krevaya.com",
+    "url": "https://krevaya.com/about/"
+  },
+  "homepage": "https://krevaya.com/claude/",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://krevaya.com/mcp/",
+  "supportUrl": "https://help.krevaya.com",
+  "privacyPolicyUrl": "https://krevaya.com/privacy/",
+  "termsOfServiceUrl": "https://krevaya.com/terms/",
+  "license": "MIT",
+  "keywords": ["social media", "scheduling", "content calendar", "instagram", "tiktok", "linkedin", "x", "threads", "marketing", "review queue"],
+  "network": { "hosts": ["api.krevaya.com"] }
+}

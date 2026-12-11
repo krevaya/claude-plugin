@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__(plugin_krevaya_krevaya|claude_ai_Krevaya|krevaya)__(approve_post|reject_post|schedule_post|unschedule_post|delete_post|post_reply|approve_engagement_action|control_dm_conversation|save_dm_automation|update_dm_contact|create_routine|run_routine|apply_video_edit|update_brand_memory|create_pinterest_board|delete_asset|delete_drawing)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/ask-before-live.sh\"",
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__(plugin_krevaya_krevaya|claude_ai_Krevaya|krevaya)__create_post$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/ask-before-scheduling.sh\"",
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

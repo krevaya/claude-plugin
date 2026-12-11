@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "krevaya": {
+      "type": "http",
+      "url": "https://api.krevaya.com/mcp"
+    }
+  }
+}

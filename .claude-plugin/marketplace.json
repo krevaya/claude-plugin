@@ -1,0 +1,15 @@
+{
+  "name": "krevaya",
+  "description": "Krevaya for Claude: draft, design and schedule social posts with review-first publishing.",
+  "owner": {
+    "name": "Gopherlume LLC",
+    "email": "support@krevaya.com",
+    "url": "https://krevaya.com/about/"
+  },
+  "plugins": [
+    {
+      "name": "krevaya",
+      "source": "./"
+    }
+  ]
+}
